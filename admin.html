@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin | Mock E-Commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <div class="brand">
+          <span class="brand-badge">MC</span>
+          <span>Mock Commerce</span>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Toggle menu">Menu</button>
+        <div class="nav-links" id="nav-links">
+          <button class="nav-close" type="button" aria-label="Close menu">&times;</button>
+          <a href="products.html">Products</a>
+          <a class="active" href="admin.html">Admin</a>
+          <a href="login.html">Login</a>
+          <a href="signup.html">Signup</a>
+          <div class="nav-actions">
+            <button class="cart-btn" type="button">
+              <span class="cart-dot"></span>
+              Cart
+            </button>
+            <a class="nav-cta" href="products.html">Start Shopping</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <h1>Admin Dashboard</h1>
+        <p>Manage mock products locally. All changes stay in your browser storage.</p>
+      </section>
+
+      <section class="metrics">
+        <article class="stat-card">
+          <div class="stat-label">Total Sales</div>
+          <div class="stat-value" id="stat-sales">$0</div>
+          <div class="stat-sub">Mock data only</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">Total Orders</div>
+          <div class="stat-value" id="stat-orders">0</div>
+          <div class="stat-sub">Last 30 days</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">Total Revenue</div>
+          <div class="stat-value" id="stat-revenue">$0</div>
+          <div class="stat-sub">All time</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-label">Total Customers</div>
+          <div class="stat-value" id="stat-customers">0</div>
+          <div class="stat-sub">Unique shoppers</div>
+        </article>
+      </section>
+
+      <section class="chart-row">
+        <div class="chart-card table-card">
+          <h2 class="section-title">Top Selling Products</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Sales</th>
+                <th>Revenue</th>
+              </tr>
+            </thead>
+            <tbody id="top-selling-body"></tbody>
+          </table>
+        </div>
+        <div class="chart-card">
+          <h2 class="section-title">Sales Share</h2>
+          <div class="chart-wrap">
+            <canvas id="sales-pie"></canvas>
+          </div>
+          <div id="pie-legend" class="legend"></div>
+        </div>
+      </section>
+
+      <section class="chart-row">
+        <div class="chart-card table-card">
+          <h2 class="section-title">Sales by Location</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Region</th>
+                <th>Orders</th>
+                <th>Revenue</th>
+              </tr>
+            </thead>
+            <tbody id="location-body"></tbody>
+          </table>
+        </div>
+        <div class="chart-card">
+          <h2 class="section-title">Revenue by Month</h2>
+          <div class="chart-wrap">
+            <canvas id="revenue-line"></canvas>
+          </div>
+          <div id="line-legend" class="legend"></div>
+        </div>
+      </section>
+
+      <section class="panel table-card">
+        <h2 class="section-title">Catalog</h2>
+        <p class="note">No database is connected. Products persist only in this browser.</p>
+        <div id="admin-empty" class="muted">No products yet. Add one below.</div>
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Price</th>
+              <th>Stock</th>
+              <th>ID</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-table-body"></tbody>
+        </table>
+      </section>
+
+      <section class="panel">
+        <h2 class="section-title">Add Product</h2>
+        <form id="add-product-form">
+          <div class="form-row">
+            <label>
+              Name
+              <input name="name" type="text" placeholder="Weekend Bag" required />
+            </label>
+            <label>
+              Category
+              <input name="category" type="text" placeholder="Accessories" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              Price
+              <input name="price" type="number" step="0.01" min="0" placeholder="89.00" required />
+            </label>
+            <label>
+              Stock
+              <input name="stock" type="number" min="0" placeholder="25" required />
+            </label>
+          </div>
+          <label>
+            Image URL
+            <input
+              name="image"
+              type="url"
+              placeholder="https://images.unsplash.com/photo-..."
+            />
+          </label>
+          <button class="btn primary" type="submit">Save Product (Mock)</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

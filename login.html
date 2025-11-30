@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Mock E-Commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <div class="brand">
+          <span class="brand-badge">MC</span>
+          <span>Mock Commerce</span>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Toggle menu">Menu</button>
+        <div class="nav-links" id="nav-links">
+          <button class="nav-close" type="button" aria-label="Close menu">&times;</button>
+          <a href="products.html">Products</a>
+          <a href="admin.html">Admin</a>
+          <a class="active" href="login.html">Login</a>
+          <a href="signup.html">Signup</a>
+          <div class="nav-actions">
+            <button class="cart-btn" type="button">
+              <span class="cart-dot"></span>
+              Cart
+            </button>
+            <a class="nav-cta" href="products.html">Start Shopping</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <h1>Login</h1>
+        <p>Mock authentication only. Submit the form to see a success message.</p>
+      </section>
+
+      <section class="panel">
+        <form id="login-form">
+          <label>
+            Email
+            <input name="email" type="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" placeholder="••••••••" required />
+          </label>
+          <button class="btn primary" type="submit">Login</button>
+          <div id="auth-message" class="muted"></div>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

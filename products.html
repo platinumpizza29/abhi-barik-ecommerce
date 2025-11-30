@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products | Mock E-Commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <div class="brand">
+          <span class="brand-badge">MC</span>
+          <span>Mock Commerce</span>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Toggle menu">Menu</button>
+        <div class="nav-links" id="nav-links">
+          <button class="nav-close" type="button" aria-label="Close menu">&times;</button>
+          <a class="active" href="products.html">Products</a>
+          <a href="admin.html">Admin</a>
+          <a href="login.html">Login</a>
+          <a href="signup.html">Signup</a>
+          <div class="nav-actions">
+            <button class="cart-btn" type="button">
+              <span class="cart-dot"></span>
+              Cart
+            </button>
+            <a class="nav-cta" href="products.html">Start Shopping</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <h1>Shop the latest picks</h1>
+        <p>Static mock products, no backend required. Add more from the Admin page.</p>
+      </section>
+
+      <h2 class="section-title">Products</h2>
+      <section id="product-grid" class="grid"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
