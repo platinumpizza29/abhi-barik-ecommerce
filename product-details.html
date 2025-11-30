@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details | Mock E-Commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="product-detail">
+    <header>
+      <nav class="nav">
+        <div class="brand">
+          <span class="brand-badge">MC</span>
+          <span>Mock Commerce</span>
+        </div>
+        <div class="nav-links">
+          <a data-page="products" href="products.html">Products</a>
+          <a data-page="cart" href="cart.html">Cart</a>
+          <a data-page="admin" href="admin.html">Admin</a>
+          <a data-page="login" href="login.html">Login</a>
+          <a data-page="signup" href="signup.html">Signup</a>
+        </div>
+        <div class="nav-actions">
+          <a class="cart-btn" href="cart.html">
+            Cart
+            <span class="cart-count">0</span>
+          </a>
+          <a class="nav-cta" href="products.html">Start Shopping</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <h1>Product Details</h1>
+        <p>View item specifics, then add to your cart.</p>
+      </section>
+
+      <section id="detail-empty" class="panel" style="display: none">
+        <p class="muted">We couldn't find that product. Try returning to the catalog.</p>
+        <a class="btn secondary" href="products.html">Back to Products</a>
+      </section>
+
+      <section id="detail-content" class="panel detail-layout" style="display: none">
+        <div class="detail-media">
+          <img id="detail-image" src="" alt="Product image" />
+        </div>
+        <div class="detail-info">
+          <div class="badge" id="detail-category"></div>
+          <h2 id="detail-title"></h2>
+          <div class="price" id="detail-price"></div>
+          <div class="muted" id="detail-stock"></div>
+          <p class="muted" id="detail-description">
+            Mock product details page. Add this item to your cart or continue browsing.
+          </p>
+          <div class="muted" id="detail-id"></div>
+          <div class="actions">
+            <button class="btn primary" id="detail-add-to-cart" type="button">Add to Cart</button>
+            <a class="btn secondary" href="products.html">Back to Products</a>
+            <a class="btn secondary" href="cart.html">Go to Cart</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./scripts/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart | Mock E-Commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="cart">
+    <header>
+      <nav class="nav">
+        <div class="brand">
+          <span class="brand-badge">MC</span>
+          <span>Mock Commerce</span>
+        </div>
+        <div class="nav-links">
+          <a data-page="products" href="products.html">Products</a>
+          <a class="active" data-page="cart" href="cart.html">Cart</a>
+          <a data-page="admin" href="admin.html">Admin</a>
+          <a data-page="login" href="login.html">Login</a>
+          <a data-page="signup" href="signup.html">Signup</a>
+        </div>
+        <div class="nav-actions">
+          <a class="cart-btn" href="cart.html">
+            Cart
+            <span class="cart-count">0</span>
+          </a>
+          <a class="nav-cta" href="products.html">Start Shopping</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page">
+      <section class="hero">
+        <h1>Your Cart</h1>
+        <p>Items stay in your browser storage. Adjust quantities or clear the cart any time.</p>
+      </section>
+
+      <section id="cart-panel" class="cart-panel">
+        <div class="cart-header">
+          <div>
+            <h2 class="section-title">Cart Items</h2>
+            <p class="muted">Review your selections below.</p>
+          </div>
+          <div id="cart-total" class="price">$0.00</div>
+        </div>
+        <div id="cart-empty" class="muted">Your cart is empty. Add products to see them here.</div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="actions">
+          <a class="btn secondary" href="products.html">Continue Shopping</a>
+          <button id="clear-cart" class="btn secondary clear-cart" type="button">Clear Cart</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./scripts/main.js"></script>
+  </body>
+</html>

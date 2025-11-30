@@ -6,27 +6,26 @@
     <title>Products | Mock E-Commerce</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body data-page="products">
     <header>
       <nav class="nav">
         <div class="brand">
           <span class="brand-badge">MC</span>
           <span>Mock Commerce</span>
         </div>
-        <button class="menu-toggle" type="button" aria-label="Toggle menu">Menu</button>
-        <div class="nav-links" id="nav-links">
-          <button class="nav-close" type="button" aria-label="Close menu">&times;</button>
-          <a class="active" href="products.html">Products</a>
-          <a href="admin.html">Admin</a>
-          <a href="login.html">Login</a>
-          <a href="signup.html">Signup</a>
-          <div class="nav-actions">
-            <button class="cart-btn" type="button">
-              <span class="cart-dot"></span>
-              Cart
-            </button>
-            <a class="nav-cta" href="products.html">Start Shopping</a>
-          </div>
+        <div class="nav-links">
+          <a class="active" data-page="products" href="products.html">Products</a>
+          <a data-page="cart" href="cart.html">Cart</a>
+          <a data-page="admin" href="admin.html">Admin</a>
+          <a data-page="login" href="login.html">Login</a>
+          <a data-page="signup" href="signup.html">Signup</a>
+        </div>
+        <div class="nav-actions">
+          <a class="cart-btn" href="cart.html">
+            Cart
+            <span class="cart-count">0</span>
+          </a>
+          <a class="nav-cta" href="products.html">Start Shopping</a>
         </div>
       </nav>
     </header>
@@ -39,8 +38,21 @@
 
       <h2 class="section-title">Products</h2>
       <section id="product-grid" class="grid"></section>
+
+      <section id="cart-panel" class="cart-panel">
+        <div class="cart-header">
+          <div>
+            <h2 class="section-title">Cart</h2>
+            <p class="muted">Simple in-browser cart. Items stay until you clear them.</p>
+          </div>
+          <div id="cart-total" class="price">$0.00</div>
+        </div>
+        <div id="cart-empty" class="muted">Your cart is empty. Add products to see them here.</div>
+        <div id="cart-items" class="cart-items"></div>
+        <button id="clear-cart" class="btn secondary clear-cart" type="button">Clear Cart</button>
+      </section>
     </main>
 
-    <script src="app.js"></script>
+    <script type="module" src="./scripts/main.js"></script>
   </body>
 </html>
